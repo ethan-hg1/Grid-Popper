@@ -252,7 +252,7 @@ on_backspace:
     sw   ra, 12(sp)
 
     la   t0, count
-    lw   a0, 0(t0)
+    lw a0, 0(t0)
     blez a0, ob_done
     addi a0, a0, -1         # count = count - 1
     sw   a0, 0(t0)
